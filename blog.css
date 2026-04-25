@@ -1,0 +1,212 @@
+/* Navigation Container for Alignment */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    /* Puts logo on left, links on right */
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Logo Styling */
+.logo img {
+    height: 60px;
+    /* Adjust this height to fit your logo design */
+    width: auto;
+    /* Maintains the logo's proportions */
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.logo img:hover {
+    transform: scale(1.05);
+    /* Slight zoom when hovering */
+}
+
+/* Ensure links stay centered/aligned */
+.nav-links {
+    display: flex;
+    gap: 15px;
+}
+
+/* Responsive adjustment for mobile */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+
+/* Banner Styles */
+.blog-banner {
+    width: 100%;
+    height: 100%;
+    /* Ensure the image 'blog.jpg' is in your project folder */
+    background: linear-gradient(rgba(226, 17, 139, 0.3), rgba(253, 252, 252, 0.3)), url('blog.jpg');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.banner-text h1 {
+    font-size: 3.5rem;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+    margin-bottom: 10px;
+}
+
+.banner-text p {
+    font-size: 1.2rem;
+    background: rgba(216, 142, 181, 0.7);
+    /* Your brand pink with transparency */
+    display: inline-block;
+    padding: 5px 20px;
+    border-radius: 50px;
+}
+
+
+/* Navigation Bar */
+nav {
+    background-color: #d88eb5;
+    /* A soft floral pink */
+    padding: 15px 20px;
+    text-align: center;
+}
+
+nav a {
+    color: rgb(19, 3, 3);
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+nav a:hover {
+    color: #ffe6f2;
+}
+
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.blog-post {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.blog-post:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+}
+
+.blog-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.blog-content {
+    padding: 25px;
+    flex-grow: 1;
+}
+
+.category-tag {
+    background: #ffe6f2;
+    color: #d88eb5;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.blog-content h2 {
+    margin: 15px 0;
+    color: #b05c89;
+    font-size: 1.5rem;
+}
+
+.blog-content p {
+    color: #666;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+}
+
+.blog-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #eee;
+    padding-top: 15px;
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.read-more {
+    color: #d88eb5;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.read-more:hover {
+    text-decoration: underline;
+}
+
+.footer-content {
+    color: #200413;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 80px;
+   margin-top: 15px;
+   flex-wrap: wrap;
+  
+
+}
+.footer {
+
+  background-color:  #f89cd9; /* Kalu pata background ekak */
+
+  color: rgb(15, 3, 13); /* Sudu pata akuru */
+
+  padding: 20px 0;
+
+  text-align: center;
+
+  position: relative;
+
+  width: 100%;
+
+  margin-top: 50px; /* Page eke anith content walin thaba ganna parathara */
+
+}
+
+.footer-contact apan{
+    font-size: 16px;
+    white-space: nowerap;
+}
+.footer-contact a{
+    color: #4da6ff;
+    text-decoration: none;
+}
+.footer-contact a:hover{
+    text-decoration: underline;
+}
